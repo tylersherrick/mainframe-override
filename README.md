@@ -60,3 +60,37 @@ feel free to follow the steps below.
 ## Submission
 
 Please submit the link to your public GitHub repository.
+
+ smart-money-44                | 2048-04-08 00:00:00
+
+ smart-money-44 | Brad       | Steele
+
+ sharp-engine-57 | Andrew     | Steele
+ stinky-tofu-98  | Kevin      | Steele
+ smart-money-44  | Brad       | Steele
+
+triple-cart-38 | password456 | Andrew     | Steele
+lance-main-11  | password789 | Lance      | Steele
+
+your-boss-99 | notagaincarter | Skylar     | Singer
+
+LidWj | your-boss-99 | triple-cart-38 | Project TAXI | Deploy Project TAXI by end of week. We need this out ASAP.
+(1 row)
+
+DczE0v2b | TAXI
+(1 row)
+
+tylersherrick@tylers-MacBook-Pro mainframe-override % node mainframe -stop
+WARNING: admin access required. Unauthorized access will be logged.
+Username: your-boss-99
+Password: notagaincarter
+Welcome, your-boss-99.
+Project ID: DczE0v2b
+Initiating project shutdown sequence...
+5...
+4...
+3...
+2...
+1...
+Project shutdown complete.
+tylersherrick@tylers-MacBook-Pro mainframe-override %
